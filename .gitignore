@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.vscode/
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary files
+*.log
+*.tmp

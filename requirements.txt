@@ -1,0 +1,8 @@
+pyserial
+joblib
+numpy
+pandas
+Pillow
+adafruit-circuitpython-ssd1306
+adafruit-blinka
+scikit-learn
